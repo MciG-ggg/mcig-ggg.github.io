@@ -11,6 +11,7 @@ tags:
 series: nanovllm-omni 开发手记
 description: torch.profiler / Kineto 告诉我们 wall-clock 里有大量 launch overhead，但"这 510ms 到底是谁在等谁"只有 ncu 能给硬证据。这篇记录在 RTX 3050 上用 Nsight Compute 抓 MiniMind-O decode loop 里 top 4 kernel 的全过程，以及怎么从那一堆百分比里读出"该上 CUDA Graph 了"。
 toc: true
+draft: true
 ---
 
 ## 上一篇写到哪了

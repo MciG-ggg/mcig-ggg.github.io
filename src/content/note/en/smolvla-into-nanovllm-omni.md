@@ -10,6 +10,7 @@ tags:
 series: nanovllm-omni Dev Notes
 description: "This post is only about how to wire the model in: the four wiring steps (pipeline.py + stage.py + deploy/smolvla.yaml + registry auto-registration), the two call paths (synthetic demo via predict_action_chunk, LIBERO eval replicating the official chain byte-for-byte), and the new ActionArtifact output contract."
 toc: true
+draft: true
 ---
 
 # Porting SmolVLA into nanovllm-omni: from LeRobot action chunks to Omni().generate(...)

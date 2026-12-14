@@ -10,6 +10,7 @@ tags:
 series: nanovllm-omni 开发手记
 description: 上一次把 MiniMind-O 从 846ms 压到 320ms 后，剩下的 ~510ms 全是 launch overhead、没有 kernel 工作。CUDA Graph 是唯一杠杆。这篇记录 5 个前置条件怎么一一就位、最终拿到 7.51× thinker decode 加速（不是全流水线 E2E——见文末勘误），以及为什么另外三个模型族不值得或不需要做同样的事。
 toc: true
+draft: true
 ---
 ## 上一篇写到哪了
 

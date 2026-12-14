@@ -10,6 +10,7 @@ tags:
 series: nanovllm-omni Dev Notes
 description: After the last post cut MiniMind-O from 846ms to 320ms, the remaining ~510ms turned out to be pure launch overhead — no kernel work. CUDA Graph was the only lever left. This post records how all 5 prerequisites fell into place one by one, the final 7.51× thinker-decode speedup (not full-pipeline E2E — see the correction note at the end), and why the other three model families either weren't worth it or didn't need the same treatment.
 toc: true
+draft: true
 ---
 ## Where the last post left off
 

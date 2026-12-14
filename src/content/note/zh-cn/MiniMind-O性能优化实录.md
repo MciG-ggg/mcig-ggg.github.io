@@ -10,6 +10,7 @@ tags:
 series: nanovllm-omni 开发手记
 description: 在只允许 monkey-patch、零新依赖、不改上游模型代码的约束下，一个人用 25 轮自动实验把 RTX 3050 上 MiniMind-O 的端到端延迟从 846ms 压到 320ms 的全过程——包括一个潜伏了 22 轮的最大真实 bug。
 toc: true
+draft: true
 ---
 ## 缘起：为什么要在 4GB 显卡上抠这几百毫秒
 

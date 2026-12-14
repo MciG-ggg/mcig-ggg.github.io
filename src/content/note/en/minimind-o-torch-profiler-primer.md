@@ -11,6 +11,7 @@ tags:
 series: nanovllm-omni Dev Notes
 description: What actually analyzed MiniMind-O this time wasn't the third-party torchprofile — it was PyTorch's built-in torch.profiler. It records CPU, CUDA kernel, and custom-stage activity through Kineto, and finally exports a Chrome trace you can open in Perfetto.
 toc: true
+draft: true
 ---
 
 ## Get the name straight first

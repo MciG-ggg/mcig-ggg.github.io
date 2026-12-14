@@ -10,6 +10,7 @@ tags:
 series: nanovllm-omni 开发手记
 description: 这篇只讲怎么接入：四步接线（pipeline.py + stage.py + deploy/smolvla.yaml + registry 自动注册）、两条调用路径（synthetic demo 走 predict_action_chunk、LIBERO eval 严格复刻官方处理链）、以及新增的 ActionArtifact 输出契约。
 toc: true
+draft: true
 ---
 
 ## 这篇只讲一件事：怎么把一个新的模型族接入 Omni()

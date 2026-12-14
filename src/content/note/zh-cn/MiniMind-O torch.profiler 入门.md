@@ -11,6 +11,7 @@ tags:
 series: nanovllm-omni 开发手记
 description: 这次真正用来分析 MiniMind-O 的，是 PyTorch 自带的 torch.profiler；第三方 torchprofile 没派上用场。它通过 Kineto 记录 CPU、CUDA kernel 和自定义阶段，最后导出一份可以在 Perfetto 里打开的 Chrome trace。
 toc: true
+draft: true
 ---
 
 ## torch.profiler 和 Kineto 是什么关系

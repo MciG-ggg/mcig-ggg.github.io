@@ -9,6 +9,7 @@ tags:
 series: nanovllm-omni 开发手记
 description: PyTorch 官方文档里 torch.cuda.CUDAGraph 那一段描述写得像法条，看完仍然不会写。这篇从一张最小可运行代码开始，把 4 步标准写法、5 条 gotcha、多 shape cache 和怎么验证图真的接通了，一一拆成可以照抄的形态。例子全部来自 nanovllm-omni 仓库的真实代码（optim/cuda_graph.py、optim/talker_cuda_graph.py、tools/profile_cuda_graph.py），不是伪代码。
 toc: true
+draft: true
 ---
 
 ## 这篇要回答的问题

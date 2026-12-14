@@ -10,6 +10,7 @@ tags:
 series: nanovllm-omni Dev Notes
 description: Under the constraints of monkey-patch only, zero new dependencies, and no touching upstream model code, one person used 25 rounds of automated experiments to cut the end-to-end latency of MiniMind-O on an RTX 3050 from 846ms to 320ms — including the biggest real bug, which lurked for 22 rounds.
 toc: true
+draft: true
 ---
 ## Why nickel-and-dime these few hundred milliseconds on a 4GB card
 

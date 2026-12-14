@@ -11,6 +11,7 @@ tags:
 series: nanovllm-omni Dev Notes
 description: torch.profiler / Kineto told us there's a lot of launch overhead in the wall-clock, but only ncu can give hard evidence for "who exactly is waiting on whom for those 510ms". This post records the whole process of catching MiniMind-O's top-4 kernels in the decode loop with Nsight Compute on the RTX 3050, and how to read "it's time for CUDA Graph" out of that pile of percentages.
 toc: true
+draft: true
 ---
 
 ## Where the last post left off
