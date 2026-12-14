@@ -24,12 +24,7 @@ const { Content: Introduction } = introduction ? await render(introduction) : ({
 const { Content: Linkroll } = linkroll ? await render(linkroll) : ({} as any);
 
 const chronicles = Object.entries<string[]>(chronicle ?? {})
-	.map(([raw, events]) => {
-		const date = new Date(raw);
-		// "YYYY-MM" keys render at month precision; full dates keep Time.date
-		const label = /^\d{4}-\d{2}$/.test(raw) ? raw.replace("-", "/") : Time.date(date);
-		return { raw, date, label, events: events ?? [] };
-	})
+	.map(([date, events]) => ({ date: new Date(date), events: events ?? [] }))
 	.sort((a, b) => b.date.getTime() - a.date.getTime());
 ---
 
@@ -64,7 +59,7 @@ const chronicles = Object.entries<string[]>(chronicle ?? {})
 					<ul class="list-none relative before:absolute before:content-[''] before:h-full before:top-2 before:border-s-2 before:border-primary after:absolute after:content-[''] after:w-3 after:h-3 after:-bottom-2 after:-start-[0.325rem] after:border-2 after:border-primary after:rounded-full after:bg-primary">
 						{chronicles.map(chronicle => (
 							<li class="relative mb-2 pb-2 ps-3 before:absolute before:content-[''] before:w-3 before:h-3 before:top-2 before:-start-[0.325rem] before:border-2 before:border-primary before:rounded-full before:bg-background">
-								<span class="relative font-mono">{chronicle.label}</span>
+								<span class="relative font-mono">{Time.date(chronicle.date)}</span>
 								<ul class="my-2 ps-3.5 list-none">
 									{chronicle.events.map(event => {
 										const remove = event?.match(/^~(?!~)(.*)$/);
