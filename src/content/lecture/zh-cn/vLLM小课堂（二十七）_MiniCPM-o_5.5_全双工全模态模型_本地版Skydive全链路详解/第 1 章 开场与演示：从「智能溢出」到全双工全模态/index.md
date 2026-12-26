@@ -6,7 +6,7 @@ tags: [课内, vLLM小课堂]
 description: 从「智能溢出」讲到 MiniCPM-o 5.5 的定位，以及书店查书、英语陪练、番茄钟改版三段现场演示。
 source_url: https://www.bilibili.com/video/BV1u7SjzzEvm/
 toc: true
-draft: true
+draft: false
 ---
 
 ```cardlink

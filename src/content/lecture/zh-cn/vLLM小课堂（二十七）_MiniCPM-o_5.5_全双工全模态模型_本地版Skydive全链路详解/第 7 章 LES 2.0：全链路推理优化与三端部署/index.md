@@ -6,7 +6,7 @@ tags: [课内, vLLM小课堂]
 description: LES 2.0 四层流水线与全套优化：P/D 两阶段预读、容错、多级缓存、层间并行、剪枝、算子重构、NPU/GPU 异构与 iPad 原型。
 source_url: https://www.bilibili.com/video/BV1u7SjzzEvm/
 toc: true
-draft: true
+draft: false
 ---
 
 ```cardlink

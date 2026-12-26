@@ -6,7 +6,7 @@ tags: [课内, vLLM小课堂]
 description: 开源节奏、前后台工具调用、35B-A3B 结构与 A7 评测分数，以及 OmniAgent-Flow / DuFlex / LES 2.0 三根支柱。
 source_url: https://www.bilibili.com/video/BV1u7SjzzEvm/
 toc: true
-draft: true
+draft: false
 ---
 
 ```cardlink

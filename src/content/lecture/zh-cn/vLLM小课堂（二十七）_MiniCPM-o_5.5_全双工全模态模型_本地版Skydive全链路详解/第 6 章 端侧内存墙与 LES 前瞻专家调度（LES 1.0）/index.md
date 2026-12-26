@@ -6,7 +6,7 @@ tags: [课内, vLLM小课堂]
 description: 12 GB 设备内存里的 MoE 账本、耗时落在两次同步之间，以及复用下一层 Router 做预读的 LES 1.0（命中率与消融）。
 source_url: https://www.bilibili.com/video/BV1u7SjzzEvm/
 toc: true
-draft: true
+draft: false
 ---
 
 ```cardlink

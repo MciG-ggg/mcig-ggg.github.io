@@ -6,7 +6,7 @@ tags: [课内, vLLM小课堂]
 description: 多模态五阶段演进、Omni-Flow 的同一条时间轴，以及从 Omni-Flow 到 OmniAgent-Flow 多了哪一步。
 source_url: https://www.bilibili.com/video/BV1u7SjzzEvm/
 toc: true
-draft: true
+draft: false
 ---
 
 ```cardlink

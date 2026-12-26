@@ -6,7 +6,7 @@ tags: [课内, vLLM小课堂]
 description: DuFlex、CPM-o Desktop、AgentBus 消息总线与共享 KV，外加 10,200W / 20W / <200W 三档功耗和全双工答疑。
 source_url: https://www.bilibili.com/video/BV1u7SjzzEvm/
 toc: true
-draft: true
+draft: false
 ---
 
 ```cardlink

@@ -6,7 +6,7 @@ tags: [课内, vLLM小课堂]
 description: 一句话让 AI 逛 Aqara 官网并整理进备忘录的社区实测，以及 Skydive 对比、API 成本和端侧部署的收尾答疑。
 source_url: https://www.bilibili.com/video/BV1u7SjzzEvm/
 toc: true
-draft: true
+draft: false
 ---
 
 ```cardlink

@@ -6,7 +6,7 @@ tags: [课内, vLLM小课堂]
 description: 面壁智能蔡天驰拆解 MiniCPM-o 5.5：原生全双工全模态的 Omni-Flow 到 OmniAgent-Flow 前后台协作与 AgentBus，以及让 35B-A3B MoE 在 iPad/iPhone 上实时跑起来的 LES 2.0 端侧推理优化。
 source_url: https://www.bilibili.com/video/BV1u7SjzzEvm/
 toc: false
-draft: true
+draft: false
 ---
 
 ```cardlink

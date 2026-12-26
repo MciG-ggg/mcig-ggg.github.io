@@ -6,7 +6,7 @@ tags: [课内, vLLM小课堂]
 description: 三场景演示（游戏搭子、睡前管家、点菜帮手）与语音切水果，最后把 Skydive + GPT-Live-1.2 合到端侧设备。
 source_url: https://www.bilibili.com/video/BV1u7SjzzEvm/
 toc: true
-draft: true
+draft: false
 ---
 
 ```cardlink
