@@ -2,7 +2,7 @@
 title: vLLM小课堂（二十七）：MiniCPM-o 5.5, 震惊到眩晕瘫坐，史上最强全双工全模态模型，本地版skydive全链路详解
 timestamp: 2026-12-26T20:00:00+08:00
 series: vLLM小课堂
-tags: [课内, vLLM小课堂]
+tags: [课外, vLLM小课堂]
 description: 面壁智能蔡天驰拆解 MiniCPM-o 5.5：原生全双工全模态的 Omni-Flow 到 OmniAgent-Flow 前后台协作与 AgentBus，以及让 35B-A3B MoE 在 iPad/iPhone 上实时跑起来的 LES 2.0 端侧推理优化。
 source_url: https://www.bilibili.com/video/BV1u7SjzzEvm/
 toc: true
