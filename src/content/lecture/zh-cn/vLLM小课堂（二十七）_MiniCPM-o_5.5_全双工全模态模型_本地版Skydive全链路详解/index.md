@@ -28,7 +28,7 @@ MiniCPM-o 5.5 要回答的问题是：模型能不能像人一样，边听边看
 
 ## 为什么做全双工全模态：智能溢出与三条要求
 
-A1 页先给一句断言：「LLM 的成功，可能已经溢出了大部分人类需求」[0:35](https://www.bilibili.com/video/BV1u7SjzzEvm/?t=35)。三组数字支撑这句话：1860–2025 年人类累计解决 119 个被命名的开放数学问题；2026 年截至 11 月，AI 辅助下直接解决 149 个，累计到 333 个；45 个前沿科学研究测试中，AI 都找到了超越人类的最佳方法。模型能力越过了大部分日常需求的线，但「智能溢出」没有落到普通人的工作和生活里 [1:20](https://www.bilibili.com/video/BV1u7SjzzEvm/?t=80)。
+一个小判断：「LLM 的成功，可能已经溢出了大部分人类需求」[0:35](https://www.bilibili.com/video/BV1u7SjzzEvm/?t=35)。三组数字支撑这句话：1860–2025 年人类累计解决 119 个被命名的开放数学问题；2026 年截至 11 月，AI 辅助下直接解决 149 个，累计到 333 个；45 个前沿科学研究测试中，AI 都找到了超越人类的最佳方法。模型能力越过了大部分日常需求的线，但「智能溢出」没有落到普通人的工作和生活里 [1:20](https://www.bilibili.com/video/BV1u7SjzzEvm/?t=80)。
 
 差距来自真实生活的两个特征 [1:38](https://www.bilibili.com/video/BV1u7SjzzEvm/?t=98)：
 
@@ -37,13 +37,13 @@ A1 页先给一句断言：「LLM 的成功，可能已经溢出了大部分人�
 
 纯文字抽象世界已经解决得不错，数学问题本身就是纯抽象概念 [1:45](https://www.bilibili.com/video/BV1u7SjzzEvm/?t=105)。要走出来，视觉、听觉、语音就得缺一不可，交互还得沿同一条时间轴持续进行。
 
-A3 把目标写成「人人都想要一个贾维斯」[3:04](https://www.bilibili.com/video/BV1u7SjzzEvm/?t=184)，并拆成三条要求：随时存在、持续感知；掌握你的全部上下文，不用你替他翻译世界；在工作和生活里给出流畅、有默契的配合。A4 用「预测未来最好的办法，就是亲手把它实现出来」承转 [3:32](https://www.bilibili.com/video/BV1u7SjzzEvm/?t=212)。
+目标被写成「人人都想要一个贾维斯」[3:04](https://www.bilibili.com/video/BV1u7SjzzEvm/?t=184)，并拆成三条要求：随时存在、持续感知；掌握你的全部上下文，不用你替他翻译世界；在工作和生活里给出流畅、有默契的配合。
 
 ### MiniCPM-o 5.5 的定位与版本线
 
-A5 标题页给出定位「全球首个原生全双工全模态智能体模型」，主标语 **边听边看边说｜边思考边行动**，三个标签：全双工原生工具调用、100B 以下全模态 SOTA、移动端本地实时交互 [4:05](https://www.bilibili.com/video/BV1u7SjzzEvm/?t=245)。
+定位是「全球首个原生全双工全模态智能体模型」，主标语 **边听边看边说｜边思考边行动**，三个标签：全双工原生工具调用、100B 以下全模态 SOTA、移动端本地实时交互 [4:05](https://www.bilibili.com/video/BV1u7SjzzEvm/?t=245)。
 
-![A5 主视觉页：MiniCPM-o 5.5「边听边看边说｜边思考边行动」，以及全双工原生工具调用、100B 以下全模态 SOTA、移动端本地实时交互三个标签](images/frame-213.png)
+![MiniCPM-o 5.5「边听边看边说｜边思考边行动」，以及全双工原生工具调用、100B 以下全模态 SOTA、移动端本地实时交互三个标签](images/frame-213.png)
 
 | 版本 | 时间 | 定位 |
 |---|---|---|
@@ -76,9 +76,9 @@ A5 标题页给出定位「全球首个原生全双工全模态智能体模型�
 
 ### 三场景：三种能力组合
 
-A9 把「游戏搭子 / 睡前管家 / 点菜帮手」并排，每栏标注一组能力 [24:52](https://www.bilibili.com/video/BV1u7SjzzEvm/?t=1492)。
+「游戏搭子 / 睡前管家 / 点菜帮手」被并排放在一起，每栏标注一组能力 [24:52](https://www.bilibili.com/video/BV1u7SjzzEvm/?t=1492)。
 
-![A9 三场景页：游戏搭子（动态视觉 + 快速工具调用）、睡前管家（物体定位 + 动态 UI 交互）、点菜帮手（原生记忆 + 智能 UI 交互）](images/frame-1707.png)
+![三场景：游戏搭子（动态视觉 + 快速工具调用）、睡前管家（物体定位 + 动态 UI 交互）、点菜帮手（原生记忆 + 智能 UI 交互）](images/frame-1707.png)
 
 | 场景 | 能力组合 | 演示要点 |
 |---|---|---|
@@ -92,17 +92,17 @@ A9 把「游戏搭子 / 睡前管家 / 点菜帮手」并排，每栏标注一�
 
 ### 合二为一：执行人与交互前台
 
-A10 页把结论写成一条公式：**SkyDive + GPT-Live-1.2 → 端侧设备**。Skydive 是「执行人」，用 computer use 执行命令，里面没有回答与汇报 [39:11](https://www.bilibili.com/video/BV1u7SjzzEvm/?t=2351)；GPT-Live 是「交互面」，陪人聊天、汇报看到了什么做了什么 [39:24](https://www.bilibili.com/video/BV1u7SjzzEvm/?t=2364)；两者模态分开。MiniCPM-o 5.5 把两者统一：前台模型对话、回答 [39:42](https://www.bilibili.com/video/BV1u7SjzzEvm/?t=2382)，同时通过工具 / agent 执行命令并拿回结果 [39:50](https://www.bilibili.com/video/BV1u7SjzzEvm/?t=2390)。
+结论是一条公式：**SkyDive + GPT-Live-1.2 → 端侧设备**。Skydive 是「执行人」，用 computer use 执行命令，里面没有回答与汇报 [39:11](https://www.bilibili.com/video/BV1u7SjzzEvm/?t=2351)；GPT-Live 是「交互面」，陪人聊天、汇报看到了什么做了什么 [39:24](https://www.bilibili.com/video/BV1u7SjzzEvm/?t=2364)；两者模态分开。MiniCPM-o 5.5 把两者统一：前台模型对话、回答 [39:42](https://www.bilibili.com/video/BV1u7SjzzEvm/?t=2382)，同时通过工具 / agent 执行命令并拿回结果 [39:50](https://www.bilibili.com/video/BV1u7SjzzEvm/?t=2390)。
 
-![A10「合二为一」：SkyDive 的执行能力与 GPT-Live-1.2 的交互能力合成端侧设备上的同一个模型](images/frame-2325.png)
+![「合二为一」：SkyDive 的执行能力与 GPT-Live-1.2 的交互能力合成端侧设备上的同一个模型](images/frame-2325.png)
 
 这条路线与 Skydive 同向但独立：双方研发期互相不知道，都在盲区里各做各的 [17:53](https://www.bilibili.com/video/BV1u7SjzzEvm/?t=1073)、[18:10](https://www.bilibili.com/video/BV1u7SjzzEvm/?t=1090)；目标都是让模型全天候实时在线陪伴 [18:54](https://www.bilibili.com/video/BV1u7SjzzEvm/?t=1134)，差别在输入节奏：音频仍是每秒一个 trunk [19:12](https://www.bilibili.com/video/BV1u7SjzzEvm/?t=1152)。
 
 ## 模型侧的三大内核：Omni-Flow 与 OmniAgent-Flow
 
-A8 用三张卡片把全片的三根支柱列出来 [22:17](https://www.bilibili.com/video/BV1u7SjzzEvm/?t=1337)：
+支撑全篇能力的三根支柱： [22:17](https://www.bilibili.com/video/BV1u7SjzzEvm/?t=1337)：
 
-![A8 核心技术页：OmniAgent-Flow（全双工原生工具调用）、DuFlex（可定制全双工交互）、LES 2.0（移动端本地实时推理）三张卡片各列难点与做法](images/frame-1339.png)
+![三大核心技术：OmniAgent-Flow（全双工原生工具调用）、DuFlex（可定制全双工交互）、LES 2.0（移动端本地实时推理）三张卡片各列难点与做法](images/frame-1339.png)
 
 | 卡片 | 难点 | 做法 |
 |---|---|---|
@@ -112,7 +112,7 @@ A8 用三张卡片把全片的三根支柱列出来 [22:17](https://www.bilibili
 
 ### 多模态能力演进：五个阶段
 
-| 时间 | 阶段 | 代表模型 | 页面上的任务 |
+| 时间 | 阶段 | 代表模型 | 任务 |
 | --- | --- | --- | --- |
 | 2021 | 图文对齐 | CLIP | 按描述匹配小狗照片 |
 | 2023 | 图像推理 | GPT-4V、LLaVA | 剪断绳子会发生什么 |
@@ -124,13 +124,13 @@ A8 用三张卡片把全片的三根支柱列出来 [22:17](https://www.bilibili
 
 ### Omni-Flow：视听输入与语音输出在同一条时间轴
 
-B3 页标题「如何让模型边看、边听、边说？」把 Omni-Flow 拆成三句话 [41:17](https://www.bilibili.com/video/BV1u7SjzzEvm/?t=2477)：
+「如何让模型边看、边听、边说？」把 Omni-Flow 拆成三句话 [41:17](https://www.bilibili.com/video/BV1u7SjzzEvm/?t=2477)：
 
 - **同一条时间轴**：视觉与听觉输入、语音输出排在同一条时间轴上。
 - **说话时仍能看、能听**：上一句还在播，这一秒新出现的画面和声音已经接收。
 - **决定此刻要不要开口**：可以安静，可以继续解说，也可以根据现场变化调整解说。
 
-![B3 Omni-Flow 系统图：视听输入与语音输出放在同一条 0–7 s 时间轴上，说话时仍能看、能听，并自行决定此刻要不要开口。](images/frame-2473.png)
+![Omni-Flow 系统图：视听输入与语音输出放在同一条 0–7 s 时间轴上，说话时仍能看、能听，并自行决定此刻要不要开口。](images/frame-2473.png)
 
 系统图分三段：左边 Multimodal Encoders 编码视听流，中间 Full-Duplex Omnimodal LLM（带 Multimodal System Prompt），右边并列三路语音解码 —— Streaming Flow Matching Decoder、Streaming Speech Token Decoder、Interleaved Speech Token Decoder。文字与语音 token 交给 TTS（token-to-wave）生成 wave 播放 [41:33](https://www.bilibili.com/video/BV1u7SjzzEvm/?t=2493)。
 
@@ -148,7 +148,7 @@ B3 页标题「如何让模型边看、边听、边说？」把 Omni-Flow 拆成
 
 从 Omni-Flow 到 OmniAgent-Flow，多出来的是工具调用能力 [43:43](https://www.bilibili.com/video/BV1u7SjzzEvm/?t=2623)：
 
-![B9「从 Omni-Flow 到 OmniAgent-Flow」：全双工原生工具调用、语音生成优先、跨时间片工具调用、返回结果异步利用四个要点。](images/frame-2613.png)
+![「从 Omni-Flow 到 OmniAgent-Flow」：全双工原生工具调用、语音生成优先、跨时间片工具调用、返回结果异步利用四个要点。](images/frame-2613.png)
 
 1. 全双工原生工具调用
 2. 语音生成优先
@@ -178,7 +178,7 @@ B3 页标题「如何让模型边看、边听、边说？」把 Omni-Flow 拆成
 
 ### 能力评测
 
-A7 页给出四组双工评测的对照 [21:57](https://www.bilibili.com/video/BV1u7SjzzEvm/?t=1317)：
+四组双工评测对照： [21:57](https://www.bilibili.com/video/BV1u7SjzzEvm/?t=1317)：
 
 | 评测集 | 方向 | MiniCPM-o 5.5 | Gemini 4 Live | Doubao-Seed Realtime-1.0 | Qwen3.5-Omni-Flash-Realtime | GPT Live-1 |
 |---|---|---|---|---|---|---|
@@ -187,13 +187,13 @@ A7 页给出四组双工评测的对照 [21:57](https://www.bilibili.com/video/B
 | OmniLiveAct | 双工工具调用 · 智能体 | **37.0** | 6.3 | 3.7 | 2.3 | N/A |
 | τ-Voice | 语音工具调用 | **87.7** | 37.9 | 75.6 | 44.4 | 81.7 |
 
-![A7 能力评测页：Omni-StreamingEval 75.1、FDB v1.5 88.3、OmniLiveAct 37.0、τ-Voice 87.7，以及与 Gemini 4 Live、Doubao-Seed Realtime-1.0 等对手的对照](images/frame-1317.png)
+![能力评测：Omni-StreamingEval 75.1、FDB v1.5 88.3、OmniLiveAct 37.0、τ-Voice 87.7，以及与 Gemini 4 Live、Doubao-Seed Realtime-1.0 等对手的对照](images/frame-1317.png)
 
 基础能力雷达对照 Qwen3.5-Omni-Flash 与 Gemini 3.5 Flash-Lite，维度共十个：GPQA Diamond、AIME26 (8 avg@16)、Daily-Omni、Video-MME-v2、VoiceBench、MMAU、Seed-TTS-Eval EN WER↓、VStyle EN、MMMU-Pro、MATH-Vision。完整榜单随开源一起放出 [22:10](https://www.bilibili.com/video/BV1u7SjzzEvm/?t=1330)。
 
 ## 前后台协作：DuFlex、CPM-o Desktop 与 AgentBus
 
-全双工解决「边说边听」，不解决「边说边办」：用户前一秒让查天气，后一秒让查机票，中间还要模型陪着说话，前台不能因为等工具结果就沉默。B10 到 B11 补的是这一层。
+全双工解决「边说边听」，不解决「边说边办」：用户前一秒让查天气，后一秒让查机票，中间还要模型陪着说话，前台不能因为等工具结果就沉默。前后台协作补的是这一层。
 
 ### DuFlex：配置感知、交互规则与工具范围
 
@@ -205,14 +205,14 @@ DuFlex 复用同一个模型，三栏各对应一个可配置面 [45:58](https:/
 
 ### CPM-o Desktop：前台持续对话，后台并行执行
 
-B11 把系统画成前台、总线、后台三段 [48:42](https://www.bilibili.com/video/BV1u7SjzzEvm/?t=2922)：
+系统分前台、总线、后台三段 [48:42](https://www.bilibili.com/video/BV1u7SjzzEvm/?t=2922)：
 
 - **前台 MiniCPM-o 5.5**：接收音频 / 视频 / 文本，用 Listen ⇄ Speak 做感知、响应与决策，输出音频和文本；需要工具时经 Call/Result 与 AgentBus 交换；身上还带一组轻量、低延迟的前台工具。
 - **AgentBus 消息总线**：连接前台与后台，负责消息队列与任务状态。
 - **后台智能体**：按 Plan·Reason·Act 跑长任务与并行任务，下挂 Tools & agents（Search、Shell、MCP、Coding agents）。
 - **Shared context & memory**：横跨前后台，放对话、记忆、状态与上下文。
 
-![B11 CPM-o Desktop 架构：前台 MiniCPM-o 5.5 与后台智能体经 AgentBus 消息总线通信，底部是共享的 Shared context & memory。](images/frame-2833.png)
+![CPM-o Desktop 架构：前台 MiniCPM-o 5.5 与后台智能体经 AgentBus 消息总线通信，底部是共享的 Shared context & memory。](images/frame-2833.png)
 
 Listen / Speak 判定继承 4.5：每一秒（一个 trunk）做一次决策，决定此刻开口输出还是继续听 [49:01](https://www.bilibili.com/video/BV1u7SjzzEvm/?t=2941)。5.5 在前台多了一步工具发起：发现需要调工具才能回答，就把工具包发出去。
 
@@ -267,9 +267,9 @@ Listen / Speak 判定继承 4.5：每一秒（一个 trunk）做一次决策，�
 
 ### 三个功耗量级
 
-B12 摆出三个功率参照：DGX H100 服务器最大功率 **10,200 W**，人脑代谢约 **20 W**，终端设备做视频通话的示例是 **< 200 W**；结论是只靠终端算力，5.5 也能时刻陪在身边 [52:59](https://www.bilibili.com/video/BV1u7SjzzEvm/?t=3179)。端侧模型能完成同样的智能化就很节能，既省资源也省钱，所以团队持续做端侧 [53:03](https://www.bilibili.com/video/BV1u7SjzzEvm/?t=3183)。
+三个功率参照：DGX H100 服务器最大功率 **10,200 W**，人脑代谢约 **20 W**，终端设备做视频通话的示例是 **< 200 W**；结论是只靠终端算力，5.5 也能时刻陪在身边 [52:59](https://www.bilibili.com/video/BV1u7SjzzEvm/?t=3179)。端侧模型能完成同样的智能化就很节能，既省资源也省钱，所以团队持续做端侧 [53:03](https://www.bilibili.com/video/BV1u7SjzzEvm/?t=3183)。
 
-![B12「以低功耗独立运行」：10,200 W 的 DGX H100 服务器、约 20 W 的人脑、<200 W 的终端视频通话三个功率量级对比。](images/frame-3175.png)
+![「以低功耗独立运行」：10,200 W 的 DGX H100 服务器、约 20 W 的人脑、<200 W 的终端视频通话三个功率量级对比。](images/frame-3175.png)
 
 ### 社区实测：一句话操作浏览器并整理备忘录
 
@@ -287,13 +287,13 @@ LES 1.0 要解决的是内存受限条件下的 MoE 端侧推理：MoE 在服务
 
 ### 三年三代与 12 GB 的内存账
 
-C2 把端侧模型排成三年三代 [1:20:03](https://www.bilibili.com/video/BV1u7SjzzEvm/?t=4803)：2024 年 MiniCPM-Llama3-V 2.5，8B dense，在 iPad 上首次真机演示；2025 年 MiniCPM-V 4.0，4B，落到 iPhone；2026 年 MiniCPM-V 4.7，35B-A3B MoE，在手机上跑起来，支撑它的是 LES 1.0。
+端侧模型三年三代 [1:20:03](https://www.bilibili.com/video/BV1u7SjzzEvm/?t=4803)：2024 年 MiniCPM-Llama3-V 2.5，8B dense，在 iPad 上首次真机演示；2025 年 MiniCPM-V 4.0，4B，落到 iPhone；2026 年 MiniCPM-V 4.7，35B-A3B MoE，在手机上跑起来，支撑它的是 LES 1.0。
 
-![C2「三年三代」：2024 年 MiniCPM-Llama3-V 2.5（8B，iPad）→ 2025 年 MiniCPM-V 4.0（4B，iPhone）→ 2026 年 MiniCPM-V 4.7（35B-A3B MoE，手机）](images/frame-4780.png)
+![「三年三代」：2024 年 MiniCPM-Llama3-V 2.5（8B，iPad）→ 2025 年 MiniCPM-V 4.0（4B，iPhone）→ 2026 年 MiniCPM-V 4.7（35B-A3B MoE，手机）](images/frame-4780.png)
 
 参数总量从 8B 到 4B 再回到 35B-A3B：总量回升，但每个 token 只激活一小撮专家，靠 MoE 把智能密度抬上去；代价是内存账更难算，因为 5.5 在 35B-A3B 主干之外还带着 ViT、APM、TTS、Token2Wav 等模块 [1:20:24](https://www.bilibili.com/video/BV1u7SjzzEvm/?t=4824)。
 
-D2 把一台 12 GB 设备的内存拆成固定预算 [1:22:03](https://www.bilibili.com/video/BV1u7SjzzEvm/?t=4923)：
+一台 12 GB 设备的内存预算 [1:22:03](https://www.bilibili.com/video/BV1u7SjzzEvm/?t=4923)：
 
 | 12 GB 设备的内存账 | 占用 |
 |---|---|
@@ -309,7 +309,7 @@ dense 方式需要约 20 GB，远远越过这条线。这条线由模型结构�
 
 把 MoE 模型放进小内存，大头的专家放到 SSD [1:22:10](https://www.bilibili.com/video/BV1u7SjzzEvm/?t=4930)，权重账目如下 [1:22:20](https://www.bilibili.com/video/BV1u7SjzzEvm/?t=4940)：
 
-| D3 的权重账目 | 数字 |
+| 权重 | 数字 |
 |---|---|
 | 常驻内存权重（注意力、词表、Router） | 2.2 B |
 | SSD 上的专家权重 | 32.2 B |
@@ -320,7 +320,7 @@ dense 方式需要约 20 GB，远远越过这条线。这条线由模型结构�
 
 内存问题解决了，代价整体转移到读取。直接按需从 SSD 读专家只有 2–3 tok/s，目标是 15 tok/s 的可用级别 [1:22:40](https://www.bilibili.com/video/BV1u7SjzzEvm/?t=4960)。内存峰值已压到 3 GB（此前方案需要 21.7 GB），但 iPhone 实测解码只有 2–3 tok/s：一句一百个 token 的回复要等半分钟，瓶颈从内存转到 I/O。
 
-![D 页「内存装得下，吞吐不足以支撑交互」：内存峰值 3 GB，iPhone 实测解码只有 2–3 tok/s，瓶颈从内存转到 I/O](images/frame-4950.png)
+![「内存装得下，吞吐不足以支撑交互」：内存峰值 3 GB，iPhone 实测解码只有 2–3 tok/s，瓶颈从内存转到 I/O](images/frame-4950.png)
 
 ### 耗时落在两次同步之间
 
@@ -405,7 +405,7 @@ LES 1.0 只覆盖 decode 阶段；到 5.5，模型要同时跑在移动端、PC 
 
 ### 三端场景与双重约束
 
-C3 按内存与用途分三档 [1:26:40](https://www.bilibili.com/video/BV1u7SjzzEvm/?t=5200)：
+按内存与用途分三档 [1:26:40](https://www.bilibili.com/video/BV1u7SjzzEvm/?t=5200)：
 
 | 场景 | 设备与内存档位 | 目标 |
 |---|---|---|
@@ -413,20 +413,20 @@ C3 按内存与用途分三档 [1:26:40](https://www.bilibili.com/video/BV1u7Sjz
 | PC 端 | 16 GB 及以上 | 完整优化与长期驻留体验 |
 | 边缘端（具身） | 边缘盒子 · 机器人 | 面向具身智能与边缘部署 |
 
-![C3 三端场景：基于 LES 2.0 同时覆盖移动端（手机 12 GB / 平板 16 GB）、PC 端（16 GB 及以上）与边缘端（具身）](images/frame-6087.png)
+![三端场景：基于 LES 2.0 同时覆盖移动端（手机 12 GB / 平板 16 GB）、PC 端（16 GB 及以上）与边缘端（具身）](images/frame-6087.png)
 
 端侧全模态实时交互受两条硬线约束 [1:26:47](https://www.bilibili.com/video/BV1u7SjzzEvm/?t=5207)：内存上 35B-A3B MoE 的权重有 20+ GB，设备可用内存只有 12–16 GB，专家权重必须放在固态存储上按需读取，且读取不能阻塞关键路径；时延上每 1 秒一帧，帧内跑完编码 → 预填充 → 解码 → 语音，输入流与输出流同时活跃、互不阻塞，单帧必须在 1 秒内完成 [1:27:13](https://www.bilibili.com/video/BV1u7SjzzEvm/?t=5233)。
 
 ### 四层流水线：多生产者—多消费者队列
 
-C5 把引擎画成四个阶段 [1:27:41](https://www.bilibili.com/video/BV1u7SjzzEvm/?t=5261)：
+引擎分四个阶段 [1:27:41](https://www.bilibili.com/video/BV1u7SjzzEvm/?t=5261)：
 
 1. **采集与编码**：相机画面、麦克风音频与控制事件进入编码队列，视觉与音频两路编码并行。
 2. **全双工推理**：预填充队列喂给 LLM 做预填充、解码与听说判定，文本响应和 Agent 调用都在这一步产生 [1:28:15](https://www.bilibili.com/video/BV1u7SjzzEvm/?t=5295)。
 3. **语音合成**：Talker 从 LLM 输出队列取走语音单元，生成声学词元。
 4. **波形与播放**：Token2Wav Encoder → DiT → Vocoder 生成音频块，播放器以 24 kHz PCM 回调消费 [1:28:34](https://www.bilibili.com/video/BV1u7SjzzEvm/?t=5314)。
 
-![C5 引擎总览：采集与编码 → 全双工推理 → Talker 语音合成 → Token2Wav 与播放四层流水线，层间以有界队列衔接](images/frame-5248.png)
+![引擎总览：采集与编码 → 全双工推理 → Talker 语音合成 → Token2Wav 与播放四层流水线，层间以有界队列衔接](images/frame-5248.png)
 
 队列是有界 FIFO，队列满时生产者等待，形成背压；同一推理线程串行访问模型上下文，多个消费者按各自节奏取用 [1:27:53](https://www.bilibili.com/video/BV1u7SjzzEvm/?t=5273)。
 
@@ -478,7 +478,7 @@ C5 把引擎画成四个阶段 [1:27:41](https://www.bilibili.com/video/BV1u7Sjz
 
 > 真路径决定输出，假路径只决定什么时候搬数据。[1:29:22](https://www.bilibili.com/video/BV1u7SjzzEvm/?t=5362)
 
-![C6 P/D 两阶段预读：预填充阶段也提前预测下一层候选专家，异步读取与当前层计算重叠；预测仅用于搬运数据，输出不变](images/frame-5338.png)
+![P/D 两阶段预读：预填充阶段也提前预测下一层候选专家，异步读取与当前层计算重叠；预测仅用于搬运数据，输出不变](images/frame-5338.png)
 
 **预读容错**：按层类型决定是否采用预测路由 [1:29:50](https://www.bilibili.com/video/BV1u7SjzzEvm/?t=5390)。精度不敏感层直接用预测的专家集合完成本层计算，专家与路由权重出自同一组概率，结果自洽；敏感层与整层常驻层保留本层真实 Router 的输出以保护精度。哪层敏感针对特定模型、特定层确定，不能直接套用到同尺寸的其他模型 [1:30:05](https://www.bilibili.com/video/BV1u7SjzzEvm/?t=5405)。这种有损改造给逐模型适配，是 1.0 与 2.0 的一处本质差异 [1:39:30](https://www.bilibili.com/video/BV1u7SjzzEvm/?t=5970)。
 
@@ -497,7 +497,7 @@ C5 把引擎画成四个阶段 [1:27:41](https://www.bilibili.com/video/BV1u7Sjz
 
 ### 层间并行：相邻两层同时计算
 
-C10 把同一组 base 输入同时送进相邻两层计算，再按 Δ-merge 得到下一组 [1:31:16](https://www.bilibili.com/video/BV1u7SjzzEvm/?t=5476)：
+同一组 base 输入同时送进相邻两层计算，再按 Δ-merge 得到下一组 [1:31:16](https://www.bilibili.com/video/BV1u7SjzzEvm/?t=5476)：
 
 $$
 h_{\text{next}} = \text{base} + \sum_{i \in \{A, B\}} \bigl(\text{out}_i - \text{base}\bigr)
@@ -517,10 +517,10 @@ $$
 
 ### 一套引擎与端侧原型
 
-C15 列出的部署形态覆盖移动端（手机·平板）、边缘端（具身）（边缘盒子·机器人）、PC 端（桌面·长期驻留）与 Web 与云端（浏览器·服务端 API），核心是一套 **llama.cpp-omni** 统一推理引擎，同一套模型产物按设备内存与算力分档配置参数 [1:33:26](https://www.bilibili.com/video/BV1u7SjzzEvm/?t=5606)。
+部署形态覆盖移动端（手机·平板）、边缘端（具身）（边缘盒子·机器人）、PC 端（桌面·长期驻留）与 Web 与云端（浏览器·服务端 API），核心是一套 **llama.cpp-omni** 统一推理引擎，同一套模型产物按设备内存与算力分档配置参数 [1:33:26](https://www.bilibili.com/video/BV1u7SjzzEvm/?t=5606)。
 
-C16 的 iPad 原型链路是相机画面加麦克风 → 本地推理（全双工·全模态）→ 语音播报，边看、边听、边说，全程无需联网 [1:33:40](https://www.bilibili.com/video/BV1u7SjzzEvm/?t=5620)。
+iPad 原型链路是相机画面加麦克风 → 本地推理（全双工·全模态）→ 语音播报，边看、边听、边说，全程无需联网 [1:33:40](https://www.bilibili.com/video/BV1u7SjzzEvm/?t=5620)。
 
-![C16「iPad：首个端侧全双工全模态实时交互原型」：相机画面 + 麦克风 → 本地全双工全模态推理 → 语音播报，边看、边听、边说且全程无需联网](images/frame-5623.png)
+![「iPad：首个端侧全双工全模态实时交互原型」：相机画面 + 麦克风 → 本地全双工全模态推理 → 语音播报，边看、边听、边说且全程无需联网](images/frame-5623.png)
 
 落地边界：打断延迟仍按每秒一个 trunk 结算，落在 trunk 尾部可在一秒内响应，落在后半段则一秒多 [1:35:48](https://www.bilibili.com/video/BV1u7SjzzEvm/?t=5748)；最低配置是较新的 iPad 和 iPhone，部分安卓旗舰也可以，千元机目前跑不动 [1:40:00](https://www.bilibili.com/video/BV1u7SjzzEvm/?t=6000)；2.0 仍是 training-free [1:40:25](https://www.bilibili.com/video/BV1u7SjzzEvm/?t=6025)。把模型放在本地也用隐私回答了端侧形态的顾虑：陪伴式设备本地放一个小盒子加一块屏幕就能跑，数据完全属于自己 [1:41:24](https://www.bilibili.com/video/BV1u7SjzzEvm/?t=6084)。
