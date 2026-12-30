@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-CN">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta name="robots" content="noindex, nofollow" />
+		<title>博客后台</title>
+		<style>
+			#cms-loading {
+				position: fixed;
+				inset: 0;
+				display: grid;
+				place-content: center;
+				text-align: center;
+				font: 16px/1.6 system-ui, -apple-system, sans-serif;
+				color: #555;
+				background: #fff;
+			}
+		</style>
+	</head>
+	<body>
+		<div id="cms-loading">
+			<p>正在加载编辑器…</p>
+			<p>如果超过 10 秒仍未打开，请刷新页面。</p>
+		</div>
+		<script src="/admin/sveltia-cms.js"></script>
+	</body>
+</html>

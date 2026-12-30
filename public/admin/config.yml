@@ -1,0 +1,184 @@
+# Sveltia CMS configuration for MciG's blog.
+# Authentication uses a GitHub fine-grained personal access token. The token is
+# stored only in the browser's local storage and is never committed here.
+backend:
+  name: github
+  repo: MciG-ggg/mcig-ggg.github.io
+  branch: main
+  auth_methods: [token]
+
+site_url: https://mcig-ggg.github.io
+display_url: https://mcig-ggg.github.io
+logo_url: https://mcig-ggg.github.io/favicon.svg
+
+media_folder: src/content/note/zh-cn/images
+public_folder: images
+
+collections:
+  - name: note_zh
+    label: 笔记 · 中文
+    label_singular: 笔记
+    folder: src/content/note/zh-cn
+    nested:
+      depth: 10
+      subfolders: true
+    meta:
+      path:
+        index_file: index
+    media_folder: images
+    public_folder: images
+    sortable_fields:
+      - { field: timestamp, default_sort: desc }
+      - title
+    fields:
+      - { name: title, label: 标题, widget: string }
+      - name: timestamp
+        label: 发布时间
+        widget: datetime
+        input_timezone: Asia/Shanghai
+      - { name: series, label: 系列, widget: string, required: false }
+      - name: tags
+        label: 标签
+        widget: list
+        required: false
+        field: { name: tag, label: 标签, widget: string }
+      - { name: description, label: 摘要, widget: text, required: false }
+      - { name: sensitive, label: 敏感内容, widget: boolean, default: false, required: false }
+      - { name: toc, label: 显示目录, widget: boolean, default: true, required: false }
+      - { name: top, label: 置顶权重, widget: number, value_type: int, default: 0, min: 0, required: false }
+      - { name: draft, label: 草稿, widget: boolean, default: false, required: false }
+      - { name: body, label: 正文, widget: markdown, modes: [raw] }
+
+  - name: note_en
+    label: 笔记 · English
+    label_singular: Note
+    folder: src/content/note/en
+    nested:
+      depth: 10
+      subfolders: true
+    meta:
+      path:
+        index_file: index
+    media_folder: images
+    public_folder: images
+    sortable_fields:
+      - { field: timestamp, default_sort: desc }
+      - title
+    fields:
+      - { name: title, label: Title, widget: string }
+      - name: timestamp
+        label: Published
+        widget: datetime
+        input_timezone: Asia/Shanghai
+      - { name: series, label: Series, widget: string, required: false }
+      - name: tags
+        label: Tags
+        widget: list
+        required: false
+        field: { name: tag, label: Tag, widget: string }
+      - { name: description, label: Description, widget: text, required: false }
+      - { name: sensitive, label: Sensitive, widget: boolean, default: false, required: false }
+      - { name: toc, label: Table of contents, widget: boolean, default: true, required: false }
+      - { name: top, label: Top priority, widget: number, value_type: int, default: 0, min: 0, required: false }
+      - { name: draft, label: Draft, widget: boolean, default: false, required: false }
+      - { name: body, label: Body, widget: markdown, modes: [raw] }
+
+  - name: lecture_zh
+    label: 讲义 · 中文
+    label_singular: 讲义
+    folder: src/content/lecture/zh-cn
+    path: "{{slug}}/index"
+    nested:
+      depth: 10
+      subfolders: true
+    meta:
+      path:
+        index_file: index
+    media_folder: images
+    public_folder: images
+    sortable_fields:
+      - { field: timestamp, default_sort: desc }
+      - title
+    fields:
+      - { name: title, label: 标题, widget: string }
+      - name: timestamp
+        label: 发布时间
+        widget: datetime
+        input_timezone: Asia/Shanghai
+      - { name: series, label: 系列, widget: string, required: false }
+      - name: tags
+        label: 标签
+        widget: list
+        required: false
+        field: { name: tag, label: 标签, widget: string }
+      - { name: description, label: 摘要, widget: text, required: false }
+      - { name: source_url, label: 来源链接, widget: string, required: false }
+      - { name: sensitive, label: 敏感内容, widget: boolean, default: false, required: false }
+      - { name: toc, label: 显示目录, widget: boolean, default: true, required: false }
+      - { name: top, label: 置顶权重, widget: number, value_type: int, default: 0, min: 0, required: false }
+      - { name: draft, label: 草稿, widget: boolean, default: false, required: false }
+      - { name: body, label: 正文, widget: markdown, modes: [raw] }
+
+  - name: jotting_zh
+    label: 碎念 · 中文
+    label_singular: 碎念
+    folder: src/content/jotting/zh-cn
+    nested:
+      depth: 10
+      subfolders: true
+    meta:
+      path:
+        index_file: index
+    media_folder: images
+    public_folder: images
+    sortable_fields:
+      - { field: timestamp, default_sort: desc }
+      - title
+    fields:
+      - { name: title, label: 标题, widget: string }
+      - name: timestamp
+        label: 发布时间
+        widget: datetime
+        input_timezone: Asia/Shanghai
+      - name: tags
+        label: 标签
+        widget: list
+        required: false
+        field: { name: tag, label: 标签, widget: string }
+      - { name: description, label: 摘要, widget: text, required: false }
+      - { name: sensitive, label: 敏感内容, widget: boolean, default: false, required: false }
+      - { name: top, label: 置顶权重, widget: number, value_type: int, default: 0, min: 0, required: false }
+      - { name: draft, label: 草稿, widget: boolean, default: false, required: false }
+      - { name: body, label: 正文, widget: markdown, modes: [raw] }
+
+  - name: jotting_en
+    label: 碎念 · English
+    label_singular: Jotting
+    folder: src/content/jotting/en
+    nested:
+      depth: 10
+      subfolders: true
+    meta:
+      path:
+        index_file: index
+    media_folder: images
+    public_folder: images
+    sortable_fields:
+      - { field: timestamp, default_sort: desc }
+      - title
+    fields:
+      - { name: title, label: Title, widget: string }
+      - name: timestamp
+        label: Published
+        widget: datetime
+        input_timezone: Asia/Shanghai
+      - name: tags
+        label: Tags
+        widget: list
+        required: false
+        field: { name: tag, label: Tag, widget: string }
+      - { name: description, label: Description, widget: text, required: false }
+      - { name: sensitive, label: Sensitive, widget: boolean, default: false, required: false }
+      - { name: top, label: Top priority, widget: number, value_type: int, default: 0, min: 0, required: false }
+      - { name: draft, label: Draft, widget: boolean, default: false, required: false }
+      - { name: body, label: Body, widget: markdown, modes: [raw] }
