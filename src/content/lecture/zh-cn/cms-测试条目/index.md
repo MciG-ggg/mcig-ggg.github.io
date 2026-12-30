@@ -1027,4 +1027,4 @@ $$
 :::
 
 :::
-:::
+:::![](images/cms-test-image.png)
