@@ -10,6 +10,7 @@ backend:
 site_url: https://mcig-ggg.github.io
 display_url: https://mcig-ggg.github.io
 app_title: MciG · 后台
+locale: zh-CN
 logo_url: https://mcig-ggg.github.io/favicon.svg
 
 # Match the blog's palette, typography and corner radius (src/styles/global.css).
