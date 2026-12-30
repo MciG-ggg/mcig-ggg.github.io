@@ -9,7 +9,26 @@ backend:
 
 site_url: https://mcig-ggg.github.io
 display_url: https://mcig-ggg.github.io
+app_title: MciG · 后台
 logo_url: https://mcig-ggg.github.io/favicon.svg
+
+# Match the blog's palette, typography and corner radius (src/styles/global.css).
+theme:
+  colors:
+    accent:
+      light: "#3566f0"
+      dark: "#4b83f5"
+    neutral:
+      light: "#2a2a28"
+      dark: "#f2f2f0"
+    background:
+      light: "#fffffd"
+      dark: "#0e0e0c"
+  fonts:
+    body: '"Noto Serif SC", "Songti SC", "STSong", serif'
+    heading: '"Noto Serif SC", "Songti SC", "STSong", serif'
+    monospace: '"Maple Mono NF CN", "JetBrains Mono", ui-monospace, monospace'
+  border_radius: 5
 
 media_folder: src/content/note/zh-cn/images
 public_folder: images

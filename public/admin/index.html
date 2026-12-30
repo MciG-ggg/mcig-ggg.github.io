@@ -5,24 +5,24 @@
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
 		<meta name="robots" content="noindex, nofollow" />
 		<title>博客后台</title>
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;700&display=swap" rel="stylesheet" />
+		<link rel="stylesheet" href="/admin/custom.css" />
 		<style>
-			#cms-loading {
-				position: fixed;
-				inset: 0;
-				display: grid;
-				place-content: center;
-				text-align: center;
-				font: 16px/1.6 system-ui, -apple-system, sans-serif;
-				color: #555;
-				background: #fff;
+			:root {
+				color-scheme: light dark;
+				--bg: light-dark(#fffffd, #0e0e0c);
+				--fg: light-dark(#2a2a28, #f2f2f0);
+			}
+			body {
+				margin: 0;
+				background: var(--bg);
+				color: var(--fg);
 			}
 		</style>
 	</head>
 	<body>
-		<div id="cms-loading">
-			<p>正在加载编辑器…</p>
-			<p>如果超过 10 秒仍未打开，请刷新页面。</p>
-		</div>
 		<script src="/admin/sveltia-cms.js"></script>
 	</body>
 </html>

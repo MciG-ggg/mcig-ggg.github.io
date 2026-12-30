@@ -1,0 +1,39 @@
+/*
+ * Admin page overrides. Sveltia's theme option handles the palette, typography
+ * and corner radius; this file picks up the remaining details from the blog's
+ * global styles (src/styles/global.css).
+ */
+:root {
+	color-scheme: light dark;
+	--blog-primary: light-dark(#2a2a28, #f2f2f0);
+	--blog-background: light-dark(#fffffd, #0e0e0c);
+	--blog-selection: light-dark(#adadacc3, #3566f04d);
+	--sui-color-background: var(--blog-background);
+	--sui-color-background-content: var(--blog-background);
+}
+
+body {
+	font-family: "Noto Serif SC", "Songti SC", "STSong", serif;
+}
+
+::selection {
+	background-color: var(--blog-selection);
+}
+
+*::-webkit-scrollbar {
+	background-color: transparent;
+	width: 5px;
+	height: 5px;
+}
+
+*::-webkit-scrollbar-thumb {
+	border-radius: 5px;
+	background-color: var(--blog-primary);
+}
+
+@supports not selector(::-webkit-scrollbar) {
+	* {
+		scrollbar-width: thin;
+		scrollbar-color: var(--blog-primary) transparent;
+	}
+}
