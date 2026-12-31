@@ -1,5 +1,34 @@
 # Changelog
 
+## [0.33.0](https://github.com/MciG-ggg/mcig-ggg.github.io/compare/v0.32.0...v0.33.0) (2026-12-31)
+
+
+### Features
+
+* add Sveltia admin CMS ([38ecba5](https://github.com/MciG-ggg/mcig-ggg.github.io/commit/38ecba5f5901c4b8e01e0342a0cb931a7c76e99c))
+* **lecture:** embed the mock papers as PDF and replace the quiz papers ([7ce257b](https://github.com/MciG-ggg/mcig-ggg.github.io/commit/7ce257bfa255f295438f04cbe3e27336763afb90))
+
+
+### Bug Fixes
+
+* **admin:** apply blog image attributes in preview ([bed7024](https://github.com/MciG-ggg/mcig-ggg.github.io/commit/bed7024e260ec093555487dbb91afd4763e00e82))
+* **admin:** resolve entry-relative preview images and polish loading ([4edb699](https://github.com/MciG-ggg/mcig-ggg.github.io/commit/4edb69984671e8b5520ad90a97abc9f79dbaa207))
+
+
+### Miscellaneous Chores
+
+* **admin:** default UI language to Chinese ([385c9de](https://github.com/MciG-ggg/mcig-ggg.github.io/commit/385c9dec9b682c0aa1c36221ad07b8c5b2d35c22))
+* include Sveltia optional chunks ([1ccca29](https://github.com/MciG-ggg/mcig-ggg.github.io/commit/1ccca29521701b79e27df1149099aab8bbe20794))
+* remove temporary CMS test image ([600d163](https://github.com/MciG-ggg/mcig-ggg.github.io/commit/600d163e596fafb43a9c02b5d58f1d353ed5e30d))
+* 引用链接从 AList 内网地址改为本地磁盘路径 ([935d83c](https://github.com/MciG-ggg/mcig-ggg.github.io/commit/935d83c243334fdba3ce9bfc398eaa60d77fcf04))
+* 忽略 python 字节码 ([4f27a7e](https://github.com/MciG-ggg/mcig-ggg.github.io/commit/4f27a7efdee1ee3d0884099234b7ae8b904b0ce6))
+* 放过自己 对齐 jotting frontmatter ([982b99b](https://github.com/MciG-ggg/mcig-ggg.github.io/commit/982b99bc399f9ce7be9f7a730b18b2fa34279130))
+
+
+### Styles
+
+* **admin:** match blog palette and typography ([ac4d4a2](https://github.com/MciG-ggg/mcig-ggg.github.io/commit/ac4d4a2c9682908439a5ee458586ba53b5051b2d))
+
 ## [0.32.0](https://github.com/MciG-ggg/mcig-ggg.github.io/compare/v0.31.4...v0.32.0) (2026-10-24)
 
 
