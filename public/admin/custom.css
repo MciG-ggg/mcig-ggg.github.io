@@ -6,6 +6,7 @@
 :root {
 	color-scheme: light dark;
 	--blog-primary: light-dark(#2a2a28, #f2f2f0);
+	--blog-muted: light-dark(#757575, #8f8f8c);
 	--blog-background: light-dark(#fffffd, #0e0e0c);
 	--blog-selection: light-dark(#adadacc3, #3566f04d);
 	--sui-color-background: var(--blog-background);
@@ -35,5 +36,57 @@ body {
 	* {
 		scrollbar-width: thin;
 		scrollbar-color: var(--blog-primary) transparent;
+	}
+}
+
+/* Entrance page: loading and sign-in share the same centered container. */
+.container.app-frame .inner {
+	gap: 1.25rem;
+	max-width: 32rem;
+	min-height: 0;
+}
+
+/* Use the blog wordmark instead of the Sveltia logo. */
+.container.app-frame .inner .logo {
+	display: none;
+}
+
+.container.app-frame .inner h1 {
+	font-size: clamp(2rem, 6vw, 2.75rem);
+	font-weight: 700;
+	letter-spacing: 0.04em;
+	line-height: 1.25;
+}
+
+.container.app-frame .inner .message {
+	margin: 0;
+	color: var(--blog-muted);
+	font-size: 0.95rem;
+	line-height: 1.8;
+}
+
+/* A quiet ink line under the loading text, matching the blog's underline links. */
+.container.app-frame .inner:has(.message[role="alert"])::after {
+	content: "";
+	width: 3.5rem;
+	height: 2px;
+	border-radius: 2px;
+	background: linear-gradient(90deg, transparent, var(--blog-primary), transparent);
+	background-size: 200% 100%;
+	animation: cms-loading-line 1.2s linear infinite;
+}
+
+@keyframes cms-loading-line {
+	from {
+		background-position: 200% 0;
+	}
+	to {
+		background-position: -200% 0;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.container.app-frame .inner:has(.message[role="alert"])::after {
+		animation: none;
 	}
 }

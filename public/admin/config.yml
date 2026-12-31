@@ -11,7 +11,6 @@ site_url: https://mcig-ggg.github.io
 display_url: https://mcig-ggg.github.io
 app_title: MciG · 后台
 locale: zh-CN
-logo_url: https://mcig-ggg.github.io/favicon.svg
 
 # Match the blog's palette, typography and corner radius (src/styles/global.css).
 theme:
@@ -45,8 +44,8 @@ collections:
     meta:
       path:
         index_file: index
-    media_folder: images
-    public_folder: images
+    media_folder: ''
+    public_folder: ''
     sortable_fields:
       - { field: timestamp, default_sort: desc }
       - title
@@ -79,8 +78,8 @@ collections:
     meta:
       path:
         index_file: index
-    media_folder: images
-    public_folder: images
+    media_folder: ''
+    public_folder: ''
     sortable_fields:
       - { field: timestamp, default_sort: desc }
       - title
@@ -114,8 +113,8 @@ collections:
     meta:
       path:
         index_file: index
-    media_folder: images
-    public_folder: images
+    media_folder: ''
+    public_folder: ''
     sortable_fields:
       - { field: timestamp, default_sort: desc }
       - title
@@ -149,8 +148,8 @@ collections:
     meta:
       path:
         index_file: index
-    media_folder: images
-    public_folder: images
+    media_folder: ''
+    public_folder: ''
     sortable_fields:
       - { field: timestamp, default_sort: desc }
       - title
@@ -181,8 +180,8 @@ collections:
     meta:
       path:
         index_file: index
-    media_folder: images
-    public_folder: images
+    media_folder: ''
+    public_folder: ''
     sortable_fields:
       - { field: timestamp, default_sort: desc }
       - title
